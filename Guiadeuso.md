@@ -17,8 +17,9 @@ Desde la carpeta principal del proyecto:
 
 ```bash
 py -3.11 -m venv venv
+```
 
-
+## 3. Información general
 El sistema de reconocimiento de Lengua de Señas Mexicana fue desarrollado utilizando Python 3.11.9 como versión principal del entorno de programación. Para ejecutar correctamente el proyecto se recomienda utilizar Windows 10 u 11, contar con una cámara integrada o webcam USB y tener instaladas las dependencias especificadas en el archivo `requirements.txt`. De manera opcional, el sistema puede utilizar un ESP32 conectado mediante USB, una pantalla LCD 20x4 con comunicación I2C y un servomotor para realizar el seguimiento horizontal de la mano mediante el movimiento de la cámara.
 
 Para preparar el proyecto en una computadora nueva se debe instalar Python 3.11.9 y posteriormente abrir una terminal dentro de la carpeta principal del proyecto. Se recomienda crear un entorno virtual mediante `py -3.11 -m venv venv`. Una vez creado, el entorno puede activarse mediante `venv\Scripts\activate`. Después se deben instalar las dependencias mediante `pip install -r requirements.txt`. Para verificar que se está utilizando la versión correcta de Python puede ejecutarse `python --version`, cuyo resultado esperado debe ser `Python 3.11.9`.
